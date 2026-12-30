@@ -4,4 +4,4 @@ Appli Android familiale : biberons, pipis, cacas, événements et rappels.
 
 Ce dépôt sert aux mises à jour intégrées. Il ne contient aucune donnée personnelle.
 
-Dernière version : [suivi-bebe-3.apk](https://github.com/jehanlol17/Suivi-bebe/raw/HEAD/suivi-bebe-3.apk) (1.2)
+Dernière version : [suivi-bebe-4.apk](https://github.com/jehanlol17/Suivi-bebe/raw/HEAD/suivi-bebe-4.apk) (1.3)
