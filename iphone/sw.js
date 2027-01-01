@@ -1,5 +1,5 @@
 // Garde l'appli sur l'iPhone pour qu'elle s'ouvre sans réseau. En ligne, la dernière version est toujours prise.
-const C='suivi-bebe-iphone-1',F=['./','app.js','natif.js','style.css','lexend.woff2','icone-180.png','icone-512.png','manifest.webmanifest'];
+const C='suivi-bebe-iphone-2',F=['./','langue.js','app-fr.js','natif-fr.js','app-en.js','natif-en.js','style.css','lexend.woff2','icone-180.png','icone-512.png','manifest.webmanifest'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(l=>Promise.all(l.filter(k=>k.startsWith('suivi-bebe-iphone-')&&k!=C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{

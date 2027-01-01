@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Suivi bébé">
 <meta name="theme-color" content="#fde8f3" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#2a1730" media="(prefers-color-scheme:dark)">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-180.png"><link rel="icon" href="icone-180.png">
-<link rel="stylesheet" href="style.css"></head><body>
+<link rel="stylesheet" href="style.css"></head><body class="choix">
 <header><button class="photo" id="photo" aria-label="Photo du bébé">👶</button><h1 id="titre">Suivi bébé</h1><button id="sync"></button></header>
 <main id="page" tabindex="-1"></main>
 <div id="actions">
@@ -17,7 +17,6 @@
 <div id="toast" role="status" hidden></div>
 <div id="voile" hidden><div id="feuille" role="dialog" aria-modal="true"></div></div>
 <div id="papier"></div>
-<section id="installer"><img src="icone-180.png" alt=""><h1>Installe <b>Suivi bébé</b></h1><p>Une minute, sans App Store.</p>
-<ol><li>Ouvre cette page dans <b>Safari</b>, si ce n’est pas déjà le cas.</li><li>Touche <b>Partager</b> (le carré avec une flèche vers le haut). S’il n’est pas visible, touche d’abord <b>•••</b>.</li><li>Choisis <b>Sur l’écran d’accueil</b>, puis <b>Ajouter</b>.</li><li>Ouvre <b>Suivi bébé</b> depuis ton écran d’accueil.</li></ol>
-<p class="aide">Ce que tu notes reste sur ton iPhone, sauf si tu actives le partage avec l’autre parent.</p></section>
-<script src="natif.js"></script><script src="app.js"></script></body></html>
+<section id="installer"></section>
+<section id="langue"><img class="logo" src="icone-180.png" alt=""><h1>Suivi <b>bébé</b></h1><p>Choisis ta langue<br><span lang="en">Choose your language</span></p><button data-langue="fr" lang="fr"><span aria-hidden="true">🇫🇷</span>Français</button><button data-langue="en" lang="en"><span aria-hidden="true">🇬🇧</span>English</button></section>
+<script src="langue.js"></script></body></html>
